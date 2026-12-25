@@ -978,6 +978,7 @@ section,
   padding: 2rem;
   border-radius: 8px;
   box-shadow: 0 0 20px rgba(0, 0, 0, 0.05);
+  height: 100%;
 }
 
 .skills .skill-box h3 {
@@ -990,6 +991,21 @@ section,
   font-size: 0.9rem;
   margin-bottom: 0.8rem;
   opacity: 0.6;
+}
+
+.skills .skill-box .skill-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.skills .skill-box .skill-tags span {
+  padding: 0.35rem 0.7rem;
+  border-radius: 50px;
+  background-color: color-mix(in srgb, var(--accent-color), transparent 90%);
+  color: var(--heading-color);
+  font-size: 0.8rem;
+  font-weight: 500;
 }
 
 .skills .skill-box .progress {
