@@ -925,6 +925,13 @@ section,
   color: color-mix(in srgb, var(--default-color), transparent 25%);
 }
 
+.portfolio .portfolio-card .portfolio-content .project-stack {
+  color: var(--heading-color);
+  font-size: 0.82rem;
+  font-weight: 600;
+  margin-bottom: 0;
+}
+
 .about .personal-info {
   margin-top: 2rem;
   padding: 2rem;
