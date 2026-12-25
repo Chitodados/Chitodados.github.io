@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>River Levels Dashboard - Web Scraping</title>
+  <meta name="description" content="">
+  <meta name="keywords" content="">
+
+  <!-- Favicons -->
+  <link href="assets/img/favicon.png" rel="icon">
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+
+  <!-- Main CSS File -->
+  <link href="assets/css/main.css" rel="stylesheet">
+
+  <style>
+    /* Sans-serif font for the entire site */
+    body {
+      font-family: sans-serif;
+      color: #333;
+    }
+
+    /* Smaller headings in #0f2943 */
+    h1 {
+      font-size: 22px;
+      font-weight: 600;
+      color: #0f2943;
+    }
+
+    h2 {
+      font-size: 20px;
+      font-weight: 600;
+      color: #0f2943;
+    }
+
+    h3 {
+      font-size: 18px;
+      font-weight: 500;
+      color: #0f2943;
+    }
+
+    /* Button styling */
+    .btn-primary {
+      background-color: #007bff;
+      border: none;
+      font-weight: 500;
+      text-transform: uppercase;
+      transition: 0.3s;
+    }
+
+    .btn-primary:hover {
+      background-color: #0056b3;
+    }
+
+    /* Button alignment */
+    .button-group {
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <main id="main">
+
+    <div class="container text-end mt-3">
+      <a href="portfolio-details2.html" class="language-switcher" lang="pt-BR" aria-label="View this page in Portuguese">PT</a>
+    </div>
+
+    <!-- Centered introduction -->
+    <div class="container text-center mt-5">
+      <div class="title-wrapper">
+        <h1>River Water Level Monitoring and Forecasting</h1>
+        <p>Your company imports products through ports connected to major rivers. Some of these products have strong summer seasonality, but drought has historically caused significant drops in river levels, potentially making certain shipping routes unusable. Monitoring river levels and forecasting future trends helps anticipate strategic decisions and mitigate risks.</p>
+      </div>
+    </div>
+
+    <!-- Portfolio Details Section -->
+    <section id="portfolio-details" class="portfolio-details section">
+      <div class="container" data-aos="fade-up">
+        <div class="row gy-4 g-lg-5">
+          <div class="col-lg-6">
+            <img src="assets/img/portfolio/Projeto_Dash_Rios/rios.png" class="img-fluid mb-4" alt="">
+            <img src="assets/img/portfolio/Projeto_Dash_Rios/dash4.png" class="img-fluid mb-4" alt="">
+          </div>
+
+          <div class="col-lg-6">
+            <div class="position-sticky" style="top: 40px">
+              <div class="portfolio-description">
+                <h2>Proposed Process:</h2>
+                <ul>
+                  <li>Data collection: Automatically scrape raw information from a reliable source (Proama Amazonas).</li>
+                  <li>Data processing and analysis: Process the data, create informative charts, and automate analysis using Python.</li>
+                  <li>Forecasting: Apply time-series models such as ARIMA to predict future river levels.</li>
+                  <li>Dynamic deployment: Make analyses and forecasts available through an intuitive, accessible platform such as an interactive dashboard.</li>
+                </ul>
+
+              </div>
+
+              <div class="portfolio-info mt-5">
+                <h3>Project Information</h3>
+                <ul>
+                  <li><strong>Category:</strong> Web Scraping/Dashboard</li>
+                  <li><strong>Project Date:</strong> November 11, 2024</li>
+                </ul>
+              </div>
+
+              <!-- Side-by-side buttons -->
+              <div class="button-group">
+                  <a href="https://dashamazonas.streamlit.app/" class="custom-btn">View Dashboard</a>
+                  <a href="https://github.com/Chitodados/dash_rios/blob/main/webscrapping_dash.py" class="custom-btn">Source Code</a>
+                  <a href="https://chitodados.github.io/index-en.html#portfolio" class="custom-btn">Back to Portfolio</a>
+              </div>
+
+              <style>
+                .button-group {
+                    display: flex;
+                    gap: 15px;
+                    justify-content: center;
+                    margin-top: 20px;
+                }
+
+                .custom-btn {
+                    background: linear-gradient(135deg, #F5DEB3, #D2B48C); /* Gradiente bege */
+                    color: #4A362A; /* Cor do texto */
+                    text-decoration: none;
+                    font-weight: bold;
+                    padding: 12px 20px;
+                    border-radius: 8px;
+                    transition: all 0.3s ease-in-out;
+                    font-size: 16px;
+                    box-shadow: 3px 3px 10px rgba(0, 0, 0, 0.2);
+                }
+
+                .custom-btn:hover {
+                    background: linear-gradient(135deg, #D2B48C, #F5DEB3);
+                    transform: scale(1.05);
+                    box-shadow: 4px 4px 15px rgba(0, 0, 0, 0.3);
+                }
+              </style>
+
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer id="footer" class="footer">
+    <div class="container">
+      <div class="social-links d-flex justify-content-center">
+        <a href="https://www.linkedin.com/in/lucas-chitolina/"><i class="bi bi-linkedin"></i></a>
+        <a href="https://github.com/Chitodados"><i class="bi bi-github"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scroll Top -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+
+  <!-- Vendor JS Files -->
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/php-email-form/validate.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
+  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+  <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
+  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+
+  <!-- Main JS File -->
+  <script src="assets/js/main.js"></script>
+
+</body>
+
+</html>

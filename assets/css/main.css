@@ -194,6 +194,16 @@ h6 {
   line-height: 0px;
 }
 
+.language-switcher {
+  display: inline-block;
+  margin-right: 10px;
+  padding: 5px 10px;
+  border: 1px solid currentColor;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
 @media (max-width: 1200px) {
   .header {
     padding-top: 10px;

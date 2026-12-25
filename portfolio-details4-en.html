@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Inventory Redistribution Across Branches</title>
+  <meta name="description" content="">
+  <meta name="keywords" content="">
+
+  <!-- Favicons -->
+  <link href="assets/img/favicon.png" rel="icon">
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+
+  <!-- Main CSS File -->
+  <link href="assets/css/main.css" rel="stylesheet">
+
+  <style>
+    /* Sans-serif font for the entire site */
+    body {
+      font-family: sans-serif;
+      color: #333;
+    }
+
+    /* Heading colors and sizes */
+    h1 {
+      font-size: 22px;
+      font-weight: 600;
+      color: #0f2943;
+    }
+
+    h2 {
+      font-size: 20px;
+      font-weight: 600;
+      color: #0f2943;
+    }
+
+    h3 {
+      font-size: 18px;
+      font-weight: 500;
+      color: #0f2943;
+    }
+
+    /* Button styling */
+    .btn-primary {
+      background-color: #007bff;
+      border: none;
+      font-weight: 500;
+      text-transform: uppercase;
+      transition: 0.3s;
+    }
+
+    .btn-primary:hover {
+      background-color: #0056b3;
+    }
+
+    .button-group {
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+      margin-top: 20px;
+    }
+
+    /* Add a shadow and rounded corners to images */
+    .img-fluid {
+      border-radius: 8px;
+      box-shadow: 3px 3px 10px rgba(0, 0, 0, 0.2);
+    }
+  </style>
+</head>
+
+<body>
+
+  <main id="main">
+
+    <div class="container text-end mt-3">
+      <a href="portfolio-details4.html" class="language-switcher" lang="pt-BR" aria-label="View this page in Portuguese">PT</a>
+    </div>
+
+    <!-- Centered heading -->
+    <div class="container text-center mt-5">
+      <div class="title-wrapper">
+        <h1>Cluster-Prioritized Inventory Redistribution Across Branches</h1>
+        <p>
+          This code redistributes inventory across branches, prioritizing Cluster 1 branches (with higher demand) and sourcing stock from lower-priority branches (Cluster 2 and above). It calculates each branch's inventory needs by comparing current stock with the amount required to meet seven months of demand, then redistributes inventory from other branches. A sequential redistribution loop reduces the available stock as quantities are allocated to Cluster 1 branches, ensuring inventory is distributed efficiently.
+        </p>
+      </div>
+    </div>
+
+    <!-- Project Details Section -->
+    <section id="portfolio-details" class="portfolio-details section">
+      <div class="container" data-aos="fade-up">
+        <div class="row gy-4 g-lg-5">
+
+          <!-- Image column -->
+          <div class="col-lg-6">
+            <img src="assets/img/portfolio/Projeto_Redistribuicao/diagrama_vertical.png" class="img-fluid mb-4" alt="Inventory redistribution diagram">
+            <p class="text-center"><em>Diagram showing inventory redistribution across branches.</em></p>
+          </div>
+
+          <!-- Content column -->
+          <div class="col-lg-6">
+            <div class="position-sticky" style="top: 40px">
+              <!-- How It Works -->
+              <div class="portfolio-description">
+                <h2>How It Works</h2>
+
+                <h3 class="mt-4">Data Reading</h3>
+                <p>The code begins by reading several data sources:</p>
+                <ul>
+                  <li>Material sales by branch over the past three months.</li>
+                  <li>Branch cluster information.</li>
+                  <li>Available inventory at each branch, including current stock and on-order quantities.</li>
+                </ul>
+
+                <h3 class="mt-4">Calculating Inventory Needs</h3>
+                <p>
+                  For each Cluster 1 branch, the required inventory is calculated to meet the next seven months of demand, based on average monthly sales and available stock.
+                </p>
+
+                <h3 class="mt-4">Inventory Redistribution</h3>
+                <ul>
+                  <li>Available stock at lower-cluster branches (Cluster 2, 3, and so on) is calculated and totaled.</li>
+                  <li>This stock is redistributed to Cluster 1 branches, prioritizing stores with higher sales.</li>
+                  <li>Stock is progressively reduced as it is allocated to each branch, preventing allocations from exceeding availability.</li>
+                </ul>
+
+                <h3 class="mt-4">Results</h3>
+                <p>After redistribution, the system generates a table with the following information:</p>
+                <ul>
+                  <li>Required inventory quantity for each branch.</li>
+                  <li>Inventory allocated to each branch.</li>
+                  <li>Remaining inventory after redistribution.</li>
+                </ul>
+              </div>
+
+              <!-- Business Impact -->
+              <div class="portfolio-info mt-5">
+                <h2>Business Impact</h2>
+
+                <h3 class="mt-4">1. Operational Efficiency</h3>
+                <ul>
+                  <li>Ensures branches with higher demand have enough stock to meet their needs and avoid stockouts.</li>
+                  <li>Improves inventory control by intelligently redistributing existing stock to optimize allocation.</li>
+                </ul>
+
+                <h3 class="mt-4">2. Inventory Management</h3>
+                <ul>
+                  <li>Redistribution helps prevent excess stock from accumulating at some branches and makes it available to branches with greater demand.</li>
+                  <li>Prioritizing higher-sales Cluster 1 branches ensures the most needed materials are sent first.</li>
+                </ul>
+
+                <h3 class="mt-4">3. Decision-Making</h3>
+                <ul>
+                  <li>Supports strategic inventory redistribution decisions based on each branch's actual demand and can help avoid additional short-term purchases.</li>
+                  <li>Provides more effective control over material flows, helping logistics teams plan operations.</li>
+                </ul>
+              </div>
+
+              <!-- Project links -->
+              <div class="button-group mt-4">
+                <a href="https://github.com/Chitodados/Chitodados.github.io/blob/main/assets/img/portfolio/Projeto_Redistribuicao/Redistribui%C3%A7%C3%A3o_Cluster.py" class="custom-btn">Source Code</a>
+                <a href="https://chitodados.github.io/index-en.html#portfolio" class="custom-btn">Back to Portfolio</a>
+              </div>
+
+              <style>
+                .button-group {
+                  display: flex;
+                  gap: 15px;
+                  justify-content: center;
+                  margin-top: 20px;
+                }
+
+                .custom-btn {
+                  background: linear-gradient(135deg, #F5DEB3, #D2B48C);
+                  color: #4A362A;
+                  text-decoration: none;
+                  font-weight: bold;
+                  padding: 12px 20px;
+                  border-radius: 8px;
+                  transition: all 0.3s ease-in-out;
+                  font-size: 16px;
+                  box-shadow: 3px 3px 10px rgba(0, 0, 0, 0.2);
+                }
+
+                .custom-btn:hover {
+                  background: linear-gradient(135deg, #D2B48C, #F5DEB3);
+                  transform: scale(1.05);
+                  box-shadow: 4px 4px 15px rgba(0, 0, 0, 0.3);
+                }
+              </style>
+
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer id="footer" class="footer">
+    <div class="container">
+      <div class="social-links d-flex justify-content-center">
+        <a href="https://www.linkedin.com/in/lucas-chitolina/"><i class="bi bi-linkedin"></i></a>
+        <a href="https://github.com/Chitodados"><i class="bi bi-github"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scroll Top -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center">
+    <i class="bi bi-arrow-up-short"></i>
+  </a>
+
+  <!-- Vendor JS Files -->
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/php-email-form/validate.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
+  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+  <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
+  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+
+  <!-- Main JS File -->
+  <script src="assets/js/main.js"></script>
+
+</body>
+
+</html>
